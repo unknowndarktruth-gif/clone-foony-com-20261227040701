@@ -1,0 +1,44 @@
+{
+  "short_name": "Foony",
+  "name": "Foony — play free online multiplayer games with friends!",
+  "description": "Instant, no-download multiplayer games you can play in the browser with all your friends.",
+  "icons": [
+    {
+      "src": "https://foony.com/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://foony.com/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+
+    {
+      "src": "https://foony.com/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+
+    {
+      "src": "https://foony.com/favicon-256x256.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    },
+    {
+      "src": "https://foony.com/favicon-128x128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    }
+  ],
+
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#2b2d42",
+  "background_color": "#2b2d42"
+}
